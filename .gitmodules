@@ -1,0 +1,3 @@
+[submodule "capcut-mcp-server"]
+	path = capcut-mcp-server
+	url = https://github.com/Atx-Guy/capcut-mcp-server.git

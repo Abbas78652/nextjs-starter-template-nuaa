@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "capcut": {
+      "command": "node",
+      "args": [
+        "./capcut-mcp-server/dist/index.js"
+      ],
+      "env": {
+        "CAPCUT_API_URL": "http://localhost:9001",
+        "TRANSPORT": "stdio"
+      }
+    }
+  }
+}
